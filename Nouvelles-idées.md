@@ -1,3 +1,4 @@
  - Insérer des informations du stage dans un fichier sur le VHD
  - Rajouter des raccourcis dans la barre des tâches
  - Remplacer la commande new-ib1Nat par une configuration du Nat du switch "Default"
+ - Ajouter une option "Empty" à la commande install-ib1course
