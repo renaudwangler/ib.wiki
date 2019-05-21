@@ -2,4 +2,3 @@
  - Rajouter des raccourcis dans la barre des tâches
  - Remplacer la commande new-ib1Nat par une configuration du Nat du switch "Default"
  - Ajouter une option "Empty" à la commande install-ib1course
- - Install-ib1Course : vérifier /ajouter présentation institutionnelle sur le bureau
